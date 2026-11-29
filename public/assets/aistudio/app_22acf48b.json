@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "MediCare AI",
+    "slug": "medicare-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#72E6D1",
+          "defaultChannel": "medicine-reminders"
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.medicareai"
+    },
+    "android": {
+      "package": "com.example.medicareai",
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM"
+      ]
+    }
+  }
+}
